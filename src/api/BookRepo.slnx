@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BookRepo.Api/BookRepo.Api.csproj" />
+    <Project Path="src/BookRepo.Application/BookRepo.Application.csproj" />
+    <Project Path="src/BookRepo.Domain/BookRepo.Domain.csproj" />
+    <Project Path="src/BookRepo.Infrastructure/BookRepo.Infrastructure.csproj" />
+  </Folder>
+</Solution>
