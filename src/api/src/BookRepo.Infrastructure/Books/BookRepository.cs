@@ -1,4 +1,7 @@
 using System.Data;
+using BookRepo.Application.Books;
+using BookRepo.Domain;
+using Npgsql;
 
 namespace BookRepo.Infrastructure.Books;
 
