@@ -5,9 +5,13 @@ using Npgsql;
 
 namespace BookRepo.Infrastructure.Books;
 
-internal sealed class BookRepository(NpgsqlDataSource dataSource) : IBookRepository
+internal sealed class BookRepository(NpgsqlDataSource dataSource, DatabaseRetry databaseRetry) : IBookRepository
 {
-    public async Task<IReadOnlyList<Book>> GetAllAsync(CancellationToken cancellationToken)
+    public async Task<IReadOnlyList<Book>> GetAllAsync(CancellationToken cancellationToken) =>
+        await databaseRetry.Reads.ExecuteAsync(
+            async token => await QueryAllAsync(token), cancellationToken);
+
+    private async Task<IReadOnlyList<Book>> QueryAllAsync(CancellationToken cancellationToken)
     {
         var reads = await GetReadsAsync(cancellationToken);
 
