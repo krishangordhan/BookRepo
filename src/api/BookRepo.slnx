@@ -5,4 +5,12 @@
     <Project Path="src/BookRepo.Domain/BookRepo.Domain.csproj" />
     <Project Path="src/BookRepo.Infrastructure/BookRepo.Infrastructure.csproj" />
   </Folder>
+  <Folder Name="/tests/" />
+  <Folder Name="/tests/unit/">
+    <Project Path="tests/unit/BookRepo.Api.UnitTests/BookRepo.Api.UnitTests.csproj" />
+    <Project Path="tests/unit/BookRepo.Application.UnitTests/BookRepo.Application.UnitTests.csproj" />
+    <Project Path="tests/unit/BookRepo.ArchitectureTests/BookRepo.ArchitectureTests.csproj" />
+    <Project Path="tests/unit/BookRepo.Domain.UnitTests/BookRepo.Domain.UnitTests.csproj" />
+    <Project Path="tests/unit/BookRepo.Infrastructure.UnitTests/BookRepo.Infrastructure.UnitTests.csproj" />
+  </Folder>
 </Solution>
