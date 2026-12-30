@@ -6,6 +6,9 @@
     <Project Path="src/BookRepo.Infrastructure/BookRepo.Infrastructure.csproj" />
   </Folder>
   <Folder Name="/tests/" />
+  <Folder Name="/tests/integration/">
+    <Project Path="tests/integration/BookRepo.Api.IntegrationTests/BookRepo.Api.IntegrationTests.csproj" />
+  </Folder>
   <Folder Name="/tests/unit/">
     <Project Path="tests/unit/BookRepo.Api.UnitTests/BookRepo.Api.UnitTests.csproj" />
     <Project Path="tests/unit/BookRepo.Application.UnitTests/BookRepo.Application.UnitTests.csproj" />

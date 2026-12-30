@@ -19,4 +19,12 @@ jobs:
       - uses: actions/setup-dotnet@v5
         with:
           dotnet-version: 10.0.x
-      - run: dotnet test BookRepo.slnx
+      - name: Unit tests
+        run: |
+          result=0
+          for project in tests/unit/*/; do
+            dotnet test "$project" || result=1
+          done
+          exit $result
+      - name: Integration tests
+        run: dotnet test tests/integration/BookRepo.Api.IntegrationTests
